@@ -1,4 +1,3 @@
-# olist-ecommerce-analysis
 # Olist E-Commerce Analysis
 
 This is my Power BI project on the Olist Brazilian e-commerce dataset. I made a dashboard to understand sales, customers, payments and delivery.
